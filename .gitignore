@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+app.log
+output.txt
+input.csv
+input.json
